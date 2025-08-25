@@ -16,7 +16,7 @@ Der fertige Text kann **direkt weiterverwendet** oder **per E-Mail versendet** w
   Vorgesetzte erhalten klare und strukturierte Berichte, unabhängig von der Sprache der Mitarbeiter.  
 
 - **🎓 Bildung & Alltag**  
-  Kinder oder Personen mit sprachlichen Barrieren können die App nutzen, um Texte einfach zu erstellen und zu teilen.  
+  Personen mit sprachlichen Barrieren können die App nutzen, um Texte einfach zu erstellen und zu teilen.  
 
 ---
 
@@ -24,7 +24,7 @@ Der fertige Text kann **direkt weiterverwendet** oder **per E-Mail versendet** w
 
 ### Technologien
 - **Frontend**: HTML, CSS, JavaScript  
-- **APIs**: Sprache-zu-Text, Übersetzung, Grammatik-Optimierung  
+- **APIs**: OpenAi  
 - **E-Mail-Versand**: Versand direkt aus der App  
 
 ### Funktionen
