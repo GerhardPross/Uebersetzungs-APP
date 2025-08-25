@@ -1,0 +1,178 @@
+/* styles.css */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.bg {
+    background-image: url('');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+}
+
+.outer, .blur {
+    max-width: 540px;
+}
+
+.blur {
+    background-color: rgba(255, 255, 255, 0.7); /* Semi-transparent white background */
+    -webkit-backdrop-filter: blur(10px); /* For Safari support */
+    backdrop-filter: blur(10px); /* Apply blur to the background */
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    z-index: 0;
+    top: 0;
+}
+
+.outer {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.container {
+    flex: 1;
+    font-size: 1.4em;
+    overflow-y: auto;
+    padding-bottom: 4em; /* Space to prevent content from being hidden behind the menu */
+    position: absolute;
+    z-index: 3;
+}
+
+.result-container {
+    padding: 1em;
+    margin-bottom: 1em;
+    text-align: left;
+    max-width: calc(540px - 2em);
+    display: block;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    z-index: 5;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    max-width: 540px;
+    background-color: #14394D;
+    border-top: 0.5em solid #3799ce;
+    padding: 0.5em 0;
+    color: white;
+}
+
+.menu button {
+    flex: 1;
+    padding: 0.3em 0;
+    font-size: 1.5em;
+    border: none;
+    background: none;
+    color: white;
+    height: 3em;
+}
+
+.menu button img {
+    max-width: 80%;
+    max-height: 2.4em;
+    width: auto;
+}
+
+button:enabled {
+    color: white;
+}
+
+button:active, button .red {
+    color: red;
+}
+
+button:disabled {
+    color: gray;
+}
+
+button img {
+    max-height: 2em;
+}
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6);
+    text-align: center;
+}
+
+.modal-content {
+    background-color: #222221;
+    color: white;
+    margin: 15% auto;
+    padding: 1.5em;
+    border-bottom: 0.6em solid #156e9e;
+    width: 80%;
+    max-width: 480px;
+}
+
+.modal-content a {
+    color: gray;
+    text-decoration: none;
+}
+
+.modal-content a:hover {
+    color: #e30513;
+}
+
+.modal-content input, .modal-content button {
+    display: block;
+    color: black;
+    font-size: 1.2em;
+    margin: 1em auto;
+    width:  17em;
+    max-width: 80%;
+    padding: 0.5em;
+    font-weight: 500;
+}
+
+.modal-content button {
+    width: 13em;
+}
+.modal-content select {
+    display: block;
+    color: black;
+    font-size: 1.2em;
+    margin: 1em auto;
+    width: 17em;
+    max-width: 80%;
+    padding: 0.5em;
+    font-weight: 500;
+}
+/* Passe das Dropdown an das Passwort-Eingabefeld an */
+.modal-content select,
+.modal-content input[type="password"] {
+    display: block;
+    color: black;
+    font-size: 1.2em;
+    margin: 1em auto;
+    width: 17em;
+    max-width: 80%;
+    padding: 0.5em;
+    font-weight: 500;
+    border: 1px solid #ccc; /* Optional: Gleiche Rahmenfarbe */
+    border-radius: 5px; /* Optional: Gleiche Rundung */
+    box-sizing: border-box;
+}

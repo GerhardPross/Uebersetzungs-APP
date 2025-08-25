@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Stark Audio Translator</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a8230ea858.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="bg"></div>
+    <div class="outer">
+        <div class="blur"></div>
+        <div class="container">
+            <div id="resultContainerOriginal" class="result-container">
+                <div style="text-align: center;">
+                <h2>Press the <i class="fa-solid fa-microphone"></i> button<br>to start recording</h2>
+                <h4>Your spoken message will be transcribed &amp; translated automatically after you stop the recording by pressing <i class="fa-solid fa-microphone"></i> again.</h4>
+                <h4>Press <i class="fa-solid fa-arrow-up-from-bracket"></i> to share the translation.</h4>
+            </div>
+            </div>
+            <div id="resultContainerGerman" class="result-container"></div>
+        </div>
+        <div class="menu">
+            <button id="infoButton" title="App Info"><img src="https://starkgroup.de/images/logo-white@2x.png"></button>
+            <button id="recordButton" title="Start Recording"><i class="fa-solid fa-microphone"></i></button>
+            <button id="shareButton" disabled title="Share Menu"><i class="fa-solid fa-arrow-up-from-bracket"></i></button>
+        </div>
+    </div>
+
+    <div id="modalKey" class="modal">
+        <div class="modal-content">
+            <h1>Enter your passphrase</h1>
+            <h3>Session valid for 30 days.</h3>
+            
+            <!-- Dropdown-Auswahl für die Firma -->
+            <select id="companySelect"></select>
+            
+            <input type="password" id="apiPasswordInput" placeholder="Passphrase provided by Starkgroup">
+            <button id="requestBackendToken">Get started</button>
+            
+            <h3>
+                <a target="_blank" href="mailto:office@starkgroup.de?subject=Please%20provide%20the%20current%20Starkgroup%20passphrase&body=Dear%20administrators%2C%20%0A%0AI%20need%20to%20access%20https%3A%2F%2Fvoice.starkgroup.de%2C%20please%20provide%20a%20passphrase%20to%20get%20access.%20%0A%0AThank%20you%20very%20much!">Obtain current passphrase</a>
+            </h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

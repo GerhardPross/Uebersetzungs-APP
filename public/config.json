@@ -1,0 +1,50 @@
+{
+    "Starkgroup": {
+        "name": "STARK Group",
+        "logo": "https://starkgroup.de/images/logo-white@2x.png",
+        "bg": "https://starkgroup.de/pics/show-software.jpg",
+        "customMail": "mailto:office@starkgroup.de?subject=Please%20provide%20the%20current%20Starkgroup%20passphrase&body=Dear%20administrators%2C%20%0A%0AI%20need%20to%20access%20https%3A%2F%2Fvoice.starkgroup.de%2C%20please%20provide%20a%20passphrase%20to%20get%20access.%20%0A%0AThank%20you%20very%20much!",
+        "targetLanguage": "German",
+        "mainColor": "white",
+        "mainLink": "gray",
+        "mainText": "black",
+        "menuText": "white",
+        "menuLink": "white",
+        "menuLinkDisabled": "gray",
+        "colorHighlight": "#3799ce",
+        "colorBackground": "#3d3d3d",
+        "colorBackdark": "#222222"
+    },
+    "michelfelder": {
+        "name": "Michelfelder",
+        "logo": "https://michelfelder.de/wp-content/uploads/2019/01/Michelfelder-Logo-negativ-h.png",
+        "bg": "https://michelfelder.de/wp-content/uploads/2019/01/Metallhintergrund-dunkel-.jpg",
+        "customMail": "mailto:michelfeder-passphrase@starkgroup.de?subject=Please%20provide%20the%20current%20Michelfelder%20passphrase&body=Dear%20administrators%2C%20%0A%0AI%20need%20to%20access%20https%3A%2F%2Fmichelfelder-voice.starkgroup.de%2C%20please%20provide%20a%20passphrase%20to%20get%20access.%20%0A%0AThank%20you%20very%20much!",
+        "targetLanguage": "German",
+        "mainColor": "white",
+        "mainLink": "gray",
+        "mainText": "black",
+        "menuText": "white",
+        "menuLink": "white",
+        "menuLinkDisabled": "gray",
+        "colorHighlight": "#004f9f",
+        "colorBackground": "#555555",
+        "colorBackdark": "#222222"
+    },
+    "Patzig": {
+        "name": "Patzig",
+        "logo": "https://www.patzig-dach.com/wp-content/uploads/2022/03/dachdecker-sindelfingen-1.png",
+        "bg": "https://www.patzig-dach.com/wp-content/uploads/2020/07/patzig-dachdecker-sindelfingen-800x531.jpg",
+        "customMail": "mailto:patzig-passphrase@starkgroup.de?subject=Please%20provide%20the%20current%20Patzig%20passphrase&body=Dear%20administrators%2C%20%0A%0AI%20need%20to%20access%20https%3A%2F%2FPatzig-voice.starkgroup.de%2C%20please%20provide%20a%20passphrase%20to%20get%20access.%20%0A%0AThank%20you%20very%20much!",
+        "targetLanguage": "German",
+        "mainColor": "white",
+        "mainLink": "gray",
+        "mainText": "black",
+        "menuText": "white",
+        "menuLink": "white",
+        "menuLinkDisabled": "gray",
+        "colorHighlight": "#b50000",
+        "colorBackground": "#3d3d3d",
+        "colorBackdark": "#222222"
+    }
+}
